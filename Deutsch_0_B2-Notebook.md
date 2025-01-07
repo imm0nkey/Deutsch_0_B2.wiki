@@ -1,8 +1,20 @@
-# 1.德语零基础语音入门
-## 1.1.课程导学
-### 1.1.1.课程引入
-Hallo!                  
-Deutschland!     
+# 1.德语零基础语音入门                 
+## 1.1.课程导学                       
+### 1.1.1.课程引入                      
+Hallo!                              
+Deutschland!        
+Bayerische Motoren Werke                     
+Das Auto                 
+Volkswagen               
+Bier                
+Oktoberfest         
+Neuer             
+Lahm                  
+Lamm            
+Schweinsteiger             
+
+    
+
 ## 1.2.德语字母表
 ## 元音发音规则  
 ## 变元音发音    
