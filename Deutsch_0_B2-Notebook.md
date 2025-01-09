@@ -4,15 +4,16 @@
 Hallo!                              
 Deutschland!        
 Bayerische Motoren Werke                     
-Das Auto                 
-Volkswagen               
+Das Auto                  
+Volkswagen                
 Bier                
-Oktoberfest         
+Oktoberfest           
 Neuer             
 Lahm                  
 Lamm            
-Schweinsteiger             
-
+Schweinsteiger              
+Löw                 
+Löwe                  
     
 
 ## 1.2.德语字母表
