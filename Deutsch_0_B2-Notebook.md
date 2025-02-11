@@ -1,20 +1,24 @@
 # 1.德语零基础语音入门                 
 ## 1.1.课程导学                       
 ### 1.1.1.课程引入                      
-Hallo!                              
-Deutschland!        
+Hallo!                               
+Deutschland!          
 Bayerische Motoren Werke                     
 Das Auto                  
 Volkswagen                
-Bier                
+Bier                 
 Oktoberfest           
 Neuer             
 Lahm                  
 Lamm            
 Schweinsteiger              
 Löw                 
-Löwe                  
-    
+Löwe                   
+Sport        
+Ball          
+Basketball    
+Volleyball            
+fußball                            
 
 ## 1.2.德语字母表
 ## 元音发音规则  
